@@ -1,1 +1,6 @@
-this is a sidebar
+* Home
+* Dev Setup
+    * MacOs
+    * Linux
+* System Architecture
+* Definitions
